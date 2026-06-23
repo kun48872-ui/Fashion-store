@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Myitkyina Fashion Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">MYITKYINA<span>FASHION</span></a>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="cartBtn" title="Cart">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-tag">New Collection 2026</p>
+        <h1>Style ကို သင့်ဘဝနဲ့ ပေါင်းစပ်လိုက်ပါ</h1>
+        <p class="hero-sub">Myitkyina မြို့မှ အရည်အသွေးမြင့် ဖက်ရှင်ဝတ်စုံများ — ခေတ်မီ ဒီဇိုင်းများနှင့် သင့်တင့်သော ဈေးနှုန်း။</p>
+        <a href="#shop" class="btn btn-primary">အခု Shopping စတင်ပါ</a>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Fashion" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="features">
+    <div class="container features-grid">
+      <div class="feature"><span>🚚</span><h4>မြန်ဆန်သော ပို့ဆောင်ရေး</h4><p>Myitkyina မြို့တွင်း တစ်နေ့အတွင်း ပို့ဆောင်</p></div>
+      <div class="feature"><span>✅</span><h4>အရည်အသွေးအာမခံ</h4><p>စစ်မှန်သော ပစ္စည်းများသာ</p></div>
+      <div class="feature"><span>💬</span><h4>24/7 ကူညီမှု</h4><p>မေးခွန်းရှိရင် ချက်ချင်းဖြေ</p></div>
+    </div>
+  </section>
+
+  <!-- ===== Shop ===== -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <div class="section-head">
+        <h2>ကျွန်ုပ်တို့၏ ထုတ်ကုန်များ</h2>
+        <p>သင်နှစ်သက်ရာ ဒီဇိုင်းကို ရွေးချယ်ပါ</p>
+      </div>
+
+      <div class="shop-controls">
+        <div class="filters" id="filters"></div>
+        <input type="text" id="searchInput" placeholder="🔍 ထုတ်ကုန် ရှာရန်..." />
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=700&q=80" alt="Store" />
+      </div>
+      <div class="about-text">
+        <h2>ကျွန်ုပ်တို့အကြောင်း</h2>
+        <p>Myitkyina Fashion Store သည် ခေတ်မီ ဖက်ရှင်ဝတ်စုံများကို သင့်တင့်သော ဈေးနှုန်းဖြင့် ဖြန့်ဖြူးပေးနေသော ဆိုင်တစ်ခု ဖြစ်ပါသည်။ ဖောက်သည်များ၏ စိတ်ကျေနပ်မှုကို ဦးစားပေးပါသည်။</p>
+        <ul class="about-list">
+          <li>📍 Myitkyina မြို့</li>
+          <li>🕗 ဖွင့်ချိန် — နံနက် 8:00 မှ ညနေ 5:00</li>
+          <li>📅 စနေ၊ တနင်္ဂနွေ ပိတ်ရက်</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>ဆက်သွယ်ရန်</h2>
+        <p>ကျွန်ုပ်တို့ကို လာရောက်လည်ပတ်နိုင်ပါသည်</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card"><span>📍</span><h4>တည်နေရာ</h4><p>Myitkyina မြို့</p></div>
+        <div class="contact-card"><span>🕗</span><h4>ဖွင့်ချိန်</h4><p>နံနက် 8:00 – ညနေ 5:00</p></div>
+        <div class="contact-card"><span>📅</span><h4>ပိတ်ရက်</h4><p>စနေ၊ တနင်္ဂနွေ</p></div>
+        <div class="contact-card"><span>📞</span><h4>ဖုန်း</h4><p>09-7958221117</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Myitkyina Fashion Store. All rights reserved.</p>
+      <button class="admin-link" id="adminBtn">⚙ Admin Panel</button>
+    </div>
+  </footer>
+
+  <!-- ===== Cart Drawer ===== -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-head">
+      <h3>🛒 စျေးခြင်းတောင်း</h3>
+      <button class="close-btn" id="closeCart">✕</button>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <div class="cart-foot">
+      <div class="cart-total">စုစုပေါင်း: <span id="cartTotal">0</span> ကျပ်</div>
+      <a class="btn btn-primary" id="checkoutBtn">Viber/Messenger ဖြင့် မှာယူရန်</a>
+    </div>
+  </aside>
+
+  <!-- ===== Admin Modal ===== -->
+  <div class="modal" id="adminModal">
+    <div class="modal-box">
+      <button class="close-btn modal-close" id="closeAdmin">✕</button>
+
+      <!-- Login -->
+      <div id="adminLogin">
+        <h3>🔐 Admin Login</h3>
+        <p class="muted">ထုတ်ကုန်များ ထည့်/ပြင်/ဖျက် ရန် ဝင်ရောက်ပါ</p>
+        <input type="password" id="adminPass" placeholder="Password ထည့်ပါ" />
+        <button class="btn btn-primary full" id="loginBtn">ဝင်ရောက်ရန်</button>
+        <p class="hint">မူရင်း password: <b>admin123</b></p>
+      </div>
+
+      <!-- Dashboard -->
+      <div id="adminPanel" style="display:none;">
+        <h3>📦 ထုတ်ကုန် စီမံခန့်ခွဲမှု</h3>
+        <form id="productForm" class="admin-form">
+          <input type="hidden" id="editId" />
+          <label>ထုတ်ကုန် အမည်</label>
+          <input type="text" id="pName" required placeholder="ဥပမာ — Cotton Shirt" />
+
+          <label>အမျိုးအစား</label>
+          <input type="text" id="pCategory" required placeholder="ဥပမာ — Men, Women, Kids" />
+
+          <label>ဈေးနှုန်း (ကျပ်)</label>
+          <input type="number" id="pPrice" required placeholder="ဥပမာ — 25000" />
+
+          <label>ပုံ URL</label>
+          <input type="text" id="pImage" required placeholder="https://..." />
+
+          <label>အကြောင်းအရာ (optional)</label>
+          <input type="text" id="pDesc" placeholder="အရောင်/အရွယ်အစား စသည်" />
+
+          <div class="form-btns">
+            <button type="submit" class="btn btn-primary" id="saveBtn">➕ ထည့်မည်</button>
+            <button type="button" class="btn btn-ghost" id="resetForm">Clear</button>
+          </div>
+        </form>
+
+        <h4 class="admin-sub">လက်ရှိ ထုတ်ကုန်များ</h4>
+        <div class="admin-list" id="adminList"></div>
+        <button class="btn btn-ghost full" id="logoutBtn">🚪 ထွက်မည်</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
